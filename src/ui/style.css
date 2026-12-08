@@ -1,0 +1,356 @@
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #eaece3;
+    color: #29382e;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #304e38;
+}
+
+h3 {
+    color: #49634b;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #172d23, #36563b);
+    color: #f5efdc;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #b59a60;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #d5c7a4;
+    letter-spacing: 3px;
+    margin-bottom: 0;
+}
+
+/* Main layout */
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.lab-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 25px;
+}
+
+.panel {
+    background-color: #faf8ef;
+    border: 1px solid #c5c9b8;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px #0000000d;
+}
+
+.panel h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #c5c9b8;
+    padding-bottom: 12px;
+}
+
+/* Creature name */
+
+#creature-name {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #a9b39e;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 16px;
+}
+
+#creature-name:focus {
+    outline: 2px solid #78936b;
+}
+
+/* Trait selection */
+
+.trait-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.trait-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background-color: #eeefe6;
+    border: 1px solid #c5c9b8;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.trait-option:hover {
+    background-color: #dce5d4;
+    border-color: #78936b;
+}
+
+.trait-option:has(input:checked) {
+    background-color: #d4e3cd;
+    border-color: #52764b;
+}
+
+.trait-option:has(input:disabled) {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #52764b;
+    width: 17px;
+    height: 17px;
+}
+
+#trait-count {
+    font-weight: bold;
+    color: #49634b;
+    margin-bottom: 0;
+}
+
+.hint {
+    color: #70796b;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Habitat selection */
+
+#environment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.environment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    background-color: #eeefe6;
+    border: 1px solid #c5c9b8;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    transition: 0.2s;
+}
+
+.environment-option:hover {
+    background-color: #dce5d4;
+    border-color: #78936b;
+}
+
+.environment-option:has(input:checked) {
+    background-color: #d4e3cd;
+    border-color: #52764b;
+}
+
+#environment-description {
+    font-style: italic;
+    color: #596b55;
+    min-height: 50px;
+}
+
+/* Experiment buttons */
+
+.experiment-controls {
+    text-align: center;
+    margin: 30px 0;
+}
+
+button {
+    font-size: 16px;
+    padding: 13px 28px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.2s;
+}
+
+#run-experiment {
+    background-color: #36563b;
+    color: #faf8ef;
+    border: 1px solid #36563b;
+    font-weight: bold;
+}
+
+#run-experiment:hover {
+    background-color: #52764b;
+    transform: translateY(-2px);
+}
+
+#reset-experiment {
+    background-color: #faf8ef;
+    color: #36563b;
+    border: 1px solid #a9b39e;
+}
+
+#reset-experiment:hover {
+    background-color: #dce5d4;
+}
+
+#error-message {
+    color: #a43e35;
+    font-weight: bold;
+}
+
+/* Experiment results */
+
+#results {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#result-creature-name {
+    font-size: 30px;
+    margin-bottom: 0;
+}
+
+#result-environment {
+    color: #70796b;
+    margin-top: 0;
+}
+
+.score-display {
+    margin: 20px 0;
+}
+
+#result-score {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-weight: bold;
+    color: #36563b;
+}
+
+#result-rating {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.score-track {
+    height: 16px;
+    background-color: #dedfd5;
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 600px;
+    margin: 20px auto 30px;
+}
+
+#score-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #78936b, #36563b);
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: left;
+}
+
+.result-category {
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.result-category h3 {
+    margin-top: 0;
+}
+
+.strengths {
+    background-color: #e0ead9;
+    border: 1px solid #a4b99a;
+}
+
+.weaknesses {
+    background-color: #f1e0da;
+    border: 1px solid #cda99d;
+}
+
+.weaknesses h3 {
+    color: #914d42;
+}
+
+.neutral {
+    background-color: #e9e7df;
+    border: 1px solid #c5c2b7;
+}
+
+.result-category ul {
+    padding-left: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #172d23;
+    color: #d5c7a4;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 750px) {
+    .lab-container {
+        grid-template-columns: 1fr;
+    }
+
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
