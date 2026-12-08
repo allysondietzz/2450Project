@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oops I Made a Creature</title>
+    <link rel="stylesheet" href="src/ui/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Oops I Made a Creature</h1>
+        <p>Create. Experiment. Discover.</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Welcome to the Creature Lab</h2>
+            <p>Design your own fictional creature and discover how
+                well it adapts to different environments.</p>
+        </section>
+
+        <div class="lab-container">
+
+            <!-- Creature creation -->
+            <section class="panel" id="creature-builder">
+
+                <h2>1. Create Your Creature</h2>
+
+                <label for="creature-name">Creature Name</label>
+                <input type="text" id="creature-name"
+                       placeholder="Name your creature" maxlength="40">
+
+                <h3>Physical Traits</h3>
+                <div id="physical-traits" class="trait-grid"></div>
+
+                <h3>Abilities</h3>
+                <div id="abilities" class="trait-grid"></div>
+
+                <p id="trait-count">0 / 5 traits selected</p>
+                <p class="hint">Select between 1 and 5 traits or abilities.</p>
+
+            </section>
+
+            <!-- Environment selection -->
+            <section class="panel" id="environment-selection">
+
+                <h2>2. Select a Habitat</h2>
+
+                <p>Where will your creature live?</p>
+
+                <div id="environment-options"></div>
+
+                <p id="environment-description"></p>
+
+            </section>
+
+        </div>
+
+        <!-- Experiment controls -->
+        <section class="experiment-controls">
+
+            <button type="button" id="run-experiment">
+                Run Experiment
+            </button>
+
+            <button type="button" id="reset-experiment">
+                Reset
+            </button>
+
+            <p id="error-message" role="alert"></p>
+
+        </section>
+
+        <!-- Experiment results -->
+        <section class="panel" id="results" hidden>
+
+            <h2>3. Experiment Results</h2>
+
+            <h3 id="result-creature-name"></h3>
+            <p id="result-environment"></p>
+
+            <div class="score-display">
+                <span id="result-score"></span>
+                <p id="result-rating"></p>
+            </div>
+
+            <div class="score-track">
+                <div id="score-bar"></div>
+            </div>
+
+            <div class="result-grid">
+
+                <div class="result-category strengths">
+                    <h3>Strengths</h3>
+                    <ul id="result-strengths"></ul>
+                </div>
+
+                <div class="result-category weaknesses">
+                    <h3>Weaknesses</h3>
+                    <ul id="result-weaknesses"></ul>
+                </div>
+
+                <div class="result-category neutral">
+                    <h3>Neutral Traits</h3>
+                    <ul id="result-neutral"></ul>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Oops I Made a Creature | Array of Sunshine</p>
+        <p>CS 2450 Software Engineering</p>
+        <p>A fictional simulation for creative experimentation.</p>
+    </footer>
+
+    <script src="src/repositories/catalog.js"></script>
+    <script src="src/services/creature.js"></script>
+    <script src="src/services/experiment.js"></script>
+    <script src="src/ui/app.js"></script>
+
+</body>
+</html>
